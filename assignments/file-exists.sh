@@ -2,14 +2,14 @@
 
 filename=$1
 
-if [ -e $filename ]; then
+if [ -e "$filename" ]; then
     echo "$filename exists"
-    if [ -r $filename ]; then
+    if [ -r "$filename" ]; then
         echo "$filename readable"
     else
         echo "$filename is not readable"
     fi
-    if [ -w $filename ]; then
+    if [ -w "$filename" ]; then
         echo "$filename writeable"
     else
         echo "$filename is not writeable"
