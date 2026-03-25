@@ -2,7 +2,7 @@
 
 filename=$1
 
-if [ -e "$filename" ]; then
+if [ -f "$filename" ]; then
     echo "$filename exists"
     if [ -r "$filename" ]; then
         echo "$filename readable"
